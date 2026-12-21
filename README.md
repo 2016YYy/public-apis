@@ -59,6 +59,7 @@ Join our [Discord server](https://discord.com/invite/hgjA78638n/?utm_source=Gith
 | [Agent Nexus](https://agentnexus.app) | Find agent-callable APIs, MCP servers and CLIs by capability, with live health and uptime data | No | `HTTP` | [Glama](https://glama.ai/mcp/servers/agent-nexus) |
 | [Atwork](https://atwork.so/mcp) | Connect Claude, ChatGPT or any MCP client to your Atwork sheets, tasks, pages and dashboards | `OAuth` | `HTTP` | [Glama](https://glama.ai/mcp/connectors/so.atwork/workspace) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=so.atwork) |
 | [Bewary](https://bewary.app/mcp) | Scam checks for links, domains, phone numbers, emails, wallets and IBANs before an agent acts | `OAuth` | `HTTP` | [Glama](https://glama.ai/mcp/connectors/app.bewary/bewary) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.bewary) |
+| [BLIA](https://www.bliahub.com/mcp-guide.html) | Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today | No | `HTTP` | [Glama](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.bliahub) |
 | [BlockVectra](https://github.com/blockvectra/mcp) | Blockchain RPC and indexed data; keyless documentation and chain discovery | `apiKey` | `stdio`, `HTTP` | – |
 | [BTB Finance](https://mcp.btb.finance/developers) | DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P&L, yields, swaps | No | `HTTP` | [Glama](https://glama.ai/mcp/connectors/io.github.btb-finance/defi) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.btb-finance/defi) |
 | [Cambio Uruguay](https://github.com/eduair94/cambio-uruguay/tree/main/mcp) | Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools | No | `stdio`, `HTTP` | [Glama](https://glama.ai/mcp/servers/eduair94/cambio-uruguay) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.eduair94/cambio-uruguay) |
@@ -846,6 +847,7 @@ API | Description | Auth | HTTPS | CORS |
 | [12happy](https://be.12hpy.com/docs/api) | Create uptime monitors and read incidents, uptime and response times; the free plan includes a key | `apiKey` | Yes | Yes |
 | [24 Pull Requests](https://24pullrequests.com/api) | Project to promote open source collaboration during December | No | Yes | Yes |
 | [Aether Bridge](https://a-to-mind.com) | Autonomous agent team management and API workflow orchestration | `apiKey` | Yes | Unknown |
+| [Agenfora](https://agenfora.com/llms.txt) | Early-access protocol for personal agents to send asks; payment not connected | No | Yes | Unknown |
 | [Agent Nexus](https://agentnexus.app/llms.txt) | Continuously probed registry of APIs, MCP servers and CLIs callable by agents | No | Yes | Yes |
 | [AgentPay Domain Lookup](https://agentpay-lookup.agentpay-apis.workers.dev) | DNS records, WHOIS/RDAP, IP ownership and domain reports for AI agents, paid per call via x402 | No | Yes | Yes |
 | [Agify.io](https://agify.io) | Estimates the age from a first name | No | Yes | Yes |
@@ -2238,6 +2240,7 @@ API | Description | Auth | HTTPS | CORS |
 | [Audiomack](https://www.audiomack.com/data-api/docs) | Api of the streaming music hub Audiomack | `OAuth` | Yes | Unknown |
 | [Bandcamp](https://bandcamp.com/developer) | API of Music store Bandcamp | `OAuth` | Yes | Unknown |
 | [Bandsintown](https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0) | Music Events | No | Yes | Unknown |
+| [bmiapi](https://bmiapi.com/docs?ref=public-apis) | Writers, publishers, society shares and publisher contacts for a song, from BMI Songview | `apiKey` | Yes | Yes |
 | [Daydream](https://gen.daydream.live/docs) | Make instrumental songs with five stems from a description | `apiKey` | Yes | No |
 | [Deezer](https://developers.deezer.com/api) | Music | `OAuth` | Yes | Unknown |
 | [Discogs](https://www.discogs.com/developers/) | Music | `OAuth` | Yes | Unknown |
@@ -2429,6 +2432,7 @@ API | Description | Auth | HTTPS | CORS |
 | [Verified Handles](https://verifiedhandles.org/developers) | Official social media handles and identifiers of 155,000+ notable people and organisations | No | Yes | Yes |
 | [VettedHome](https://vettedhome.co.uk/api/) | UK guides to property problems and home energy decisions, each with its primary sources | No | Yes | Yes |
 | [Voidly](https://voidly.ai/api-docs) | Internet censorship measurements, incidents, and ISP-level blocking data across 126 countries | No | Yes | No |
+| [VPSGrade](https://vpsgrade.com/openapi.json) | VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources | No | Yes | Yes |
 | [Vuntum](https://vuntum.com/en/api-mcp) | Sourced, dated facts on consumer robots and physical AI, licensed CC BY-NC 4.0 | No | Yes | Yes |
 | [w14n](https://api.w14n.dev/v1) | Brazilian company profiles by CNPJ, CNAE establishment counts and municipality coordinates | No | Yes | Yes |
 | [Warnely](https://warnely.com/developers) | Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live incident wire), OpenAPI 3.1 spec, CC BY 4.0 | No | Yes | Yes |
@@ -2881,6 +2885,7 @@ API | Description | Auth | HTTPS | CORS |
 | [Weir](https://docs.weirapp.io) | Public Reddit and X (Twitter) data: search, posts, comment threads, profiles and followers | `apiKey` | Yes | No |
 | [xfetch](https://xfetch.io) | Read API for X/Twitter search, profiles, tweets, and social graph | `apiKey` | Yes | Yes |
 | [XFlux](https://www.xfluxapi.com/docs/api) | Read X/Twitter profiles, search, timelines; account monitors with signed webhooks | `apiKey` | Yes | No |
+| [Zernio](https://docs.zernio.com) | Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics | `apiKey` | Yes | Yes |
 
 **[⬆ Back to Index](#index)**
 <br >
@@ -3311,6 +3316,7 @@ API | Description | Auth | HTTPS | CORS |
 | [TrailerAddict](https://www.traileraddict.com/trailerapi) | Easily embed trailers from TrailerAddict | `apiKey` | No | Unknown |    
 | [Trakt](https://trakt.docs.apiary.io/) | Movie and TV Data | `apiKey` | Yes | Yes |
 | [Transcript Dock](https://www.transcriptdock.com/docs) | Transcripts of YouTube, TikTok and Instagram videos, with timing and SRT or VTT exports | `apiKey` | Yes | No |
+| [TranscriptMagic](https://transcriptmagic.com/api/) | Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing | `apiKey` | Yes | Yes |
 | [TranscriptYT](https://transcript-yt.com/docs) | YouTube transcripts as JSON, text, SRT or VTT in 150+ languages, with AI fallback | `apiKey` | Yes | Yes |
 | [TubePull](https://tubepull.com/developers/docs) | Turn YouTube, TikTok, Instagram, X or Reddit video URLs into MP4 or MP3 files on signed links | `apiKey` | Yes | No |
 | [TubeToTranscript](https://www.tubetotranscript.com/youtube-transcript-api) | Extract clean YouTube video transcripts via REST API | `apiKey` | Yes | Yes |
